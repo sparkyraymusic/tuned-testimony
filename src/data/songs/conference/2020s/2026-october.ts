@@ -430,4 +430,24 @@ export const october2026ConferenceSongs: Song[] = [
       { name: "YouTube Lyric Video", url: "https://youtu.be/BHTg5CqelOg", }
     ],
   },
+  {
+    slug: "gary-e-stevenson-fruit-to-make-one-happy",
+    title: "Fruit to Make One Happy",
+    collection: "Conference",
+    releaseType: "Single",
+    style: "Conference Talk Song",
+    image: "/songs/conference/2026/october/gary-e-stevenson-fruit-to-make-one-happy.webp",
+    conferenceYear: 2026,
+    conferenceMonth: "October",
+    conferenceSession: "Sunday Afternoon",
+    conferenceSessionOrder: 4,
+    conferenceSpeaker: "Gary E. Stevenson",
+    conferenceTalkOrder: 34,
+    releaseDate: "2026-10-19",
+    description: "A Conference Talk Song inspired by Brother Gary E. Stevenson's October 2026 message, “Fruit to Make One Happy”.",
+    links: [
+      { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/57stevenson?lang=eng", },
+      { name: "YouTube Lyric Video", url: "https://youtu.be/hPavftfGAEE", }
+    ],
+  },
 ];
