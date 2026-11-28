@@ -444,7 +444,7 @@ export const october2026ConferenceSongs: Song[] = [
     conferenceSpeaker: "Gary E. Stevenson",
     conferenceTalkOrder: 34,
     releaseDate: "2026-10-19",
-    description: "A Conference Talk Song inspired by Brother Gary E. Stevenson's October 2026 message, “Fruit to Make One Happy”.",
+    description: "Inspired by Elder Gary E. Stevenson's October 2026 General Conference address, “Fruit to Make One Happy” is a joyful acoustic folk-pop song that draws on Lehi's vision of the tree of life. It celebrates our identity as children of God, the plan of happiness, and the gift of the Holy Ghost, reminding us that the joy of living the gospel of Jesus Christ grows sweeter when we share it.",
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/57stevenson?lang=eng", },
       { name: "YouTube Lyric Video", url: "https://youtu.be/hPavftfGAEE", }
