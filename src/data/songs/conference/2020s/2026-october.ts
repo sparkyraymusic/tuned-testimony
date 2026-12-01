@@ -427,7 +427,12 @@ export const october2026ConferenceSongs: Song[] = [
     description: "A Conference Talk Song inspired by Brother Paul H. Sinclair's October 2026 message, “Quick to Help, Slow to Judge”.",
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/56sinclair?lang=eng", },
-      { name: "YouTube Lyric Video", url: "https://youtu.be/BHTg5CqelOg", }
+      { name: "YouTube Lyric Video", url: "https://youtu.be/BHTg5CqelOg", },
+      { name: "Apple Music", url: "https://music.apple.com/us/album/quick-to-help-slow-to-judge-single/6841483355", },
+      { name: "Deezer", url: "https://link.deezer.com/s/357i4gfdLeq4Ty3IwD9zq", },
+      { name: "Spotify", url: "https://open.spotify.com/track/6Yc2CRhrqy1UmDlwylrKxN?si=d58fa962254a420c", },
+      { name: "YouTube Music", url: "https://music.youtube.com/watch?v=e8j7ku89-_Y&si=dS4d41xq6CX5ebYF&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HTFKX1B1?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_zwCymUCeIFky0gtiHQ97urPiU", },
     ],
   },
   {

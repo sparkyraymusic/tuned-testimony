@@ -13,6 +13,7 @@ const languageLabels: Record<string, { nativeName: string; code: string }> = {
   Tagalog: { nativeName: "Tagalog", code: "tl" },
   Japanese: { nativeName: "日本語", code: "ja" },
   German: { nativeName: "Deutsch", code: "de" },
+  French: { nativeName: "Français", code: "fr" },
 };
 
 const preferredLanguageOrder = Object.keys(languageLabels);

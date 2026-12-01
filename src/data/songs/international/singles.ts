@@ -2,6 +2,20 @@ import type { Song } from "../types";
 
 export const internationalSingles: Song[] = [
   {
+    slug: "il-est-ne-le-divin-enfant",
+    hymnId: "he-is-born-the-divine-christ-child",
+    title: "Il est né le divin Enfant",
+    collection: "International",
+    releaseType: "Single",
+    style: "French",
+    image: "/songs/hymns/international/french/il-est-ne-le-divin-enfant.webp",
+    description: "A French-language arrangement of the Christmas carol He Is Born, the Divine Christ Child.",
+    links: [
+      { name: "Hymn", url: "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/he-is-born-the-divine-christ-child?lang=fra", },
+      { name: "YouTube Lyric Video", url: "https://youtu.be/fM0cvB9FyM4" },
+    ],
+  },
+  {
     slug: "now-let-us-rejoice-spanish",
     hymnId: "now-let-us-rejoice",
     title: "Ya regocijemos",

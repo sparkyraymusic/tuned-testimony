@@ -629,6 +629,12 @@ export const hymnCatalog = {
       "home-and-church": "1040"
     }
   },
+  "he-is-born-the-divine-christ-child": {
+    "title": "He Is Born, the Divine Christ Child",
+    "numbers": {
+      "home-and-church": "1202"
+    }
+  },
   "what-child-is-this": {
     "title": "What Child Is This?",
     "numbers": {
