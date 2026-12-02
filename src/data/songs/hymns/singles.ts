@@ -3,6 +3,20 @@ import type { Song } from "../types";
 
 export const hymnSingles: Song[] = [
   {
+    slug: "god-rest-ye-merry-gentlemen-caribbean-roots-gospel-reggae",
+    hymnId: "god-rest-ye-merry-gentlemen",
+    title: "God Rest Ye Merry, Gentlemen",
+    collection: "Hymns",
+    releaseType: "Single",
+    releaseDate: "2026-12-01",
+    style: "Caribbean Roots Gospel Reggae",
+    description: "A Caribbean roots gospel reggae arrangement of the traditional Christmas carol God Rest Ye Merry, Gentlemen.",
+    image: "/songs/hymns/god-rest-ye-merry-gentlemen-caribbean-roots-gospel-reggae.webp",
+    links: [
+      { name: "YouTube Lyric Video", url: "https://youtu.be/oR-1ugrjFcE" },
+    ],
+  },
+  {
     slug: "now-let-us-rejoice-pop",
     hymnId: "now-let-us-rejoice",
     title: "Now Let Us Rejoice",

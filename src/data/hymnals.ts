@@ -647,6 +647,11 @@ export const hymnCatalog = {
       "home-and-church": "1208"
     }
   },
+  // Hymns outside the indexed hymnals
+  "god-rest-ye-merry-gentlemen": {
+    title: "God Rest Ye Merry, Gentlemen",
+    numbers: {},
+  },
 } satisfies Record<string, HymnDefinition>;
 
 export type HymnId = keyof typeof hymnCatalog;
