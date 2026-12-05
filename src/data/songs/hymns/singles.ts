@@ -3,7 +3,23 @@ import type { Song } from "../types";
 
 export const hymnSingles: Song[] = [
   {
+    slug: "o-holy-night-cinematic-soul-gospel",
+    featured: true,
+    hymnId: "o-holy-night",
+    title: "O Holy Night",
+    collection: "Hymns",
+    releaseType: "Single",
+    releaseDate: "2026-12-01",
+    style: "Cinematic Soul Gospel",
+    description: "A cinematic Soul Gospel arrangement of the traditional Christmas carol O Holy Night.",
+    image: "/songs/hymns/o-holy-night-cinematic-soul-gospel.webp",
+    links: [
+      { name: "YouTube Lyric Video", url: "https://youtu.be/26EbnYsO4nw" },
+    ],
+  }, 
+	{
     slug: "god-rest-ye-merry-gentlemen-caribbean-roots-gospel-reggae",
+    featured: true,
     hymnId: "god-rest-ye-merry-gentlemen",
     title: "God Rest Ye Merry, Gentlemen",
     collection: "Hymns",

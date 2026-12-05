@@ -652,6 +652,10 @@ export const hymnCatalog = {
     title: "God Rest Ye Merry, Gentlemen",
     numbers: {},
   },
+  "o-holy-night": {
+    title: "O Holy Night",
+    numbers: {},
+  },
 } satisfies Record<string, HymnDefinition>;
 
 export type HymnId = keyof typeof hymnCatalog;

@@ -13,6 +13,11 @@ export const internationalSingles: Song[] = [
     links: [
       { name: "Hymn", url: "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/he-is-born-the-divine-christ-child?lang=fra", },
       { name: "YouTube Lyric Video", url: "https://youtu.be/fM0cvB9FyM4" },
+      { name: "Spotify", url: "https://open.spotify.com/track/0PKm1Xku9YvNUipYINEMoN?si=bf1c6ef645b04031", },
+      { name: "YouTube Music", url: "https://music.youtube.com/watch?v=0lLsCfSum2I&si=HdS6Y_OgzNlwNgNB&drli=1", },
+      { name: "Apple Music", url: "https://music.apple.com/us/song/il-est-n%C3%A9-le-divin-enfant/6842951828", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HTVKZPTW?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_ymtEXgmlKSEhKCnI8uL7uI4QD", },
+      { name: "Deezer", url: "https://link.deezer.com/s/35926fyxDv9QHLny15Gn3", },
     ],
   },
   {
