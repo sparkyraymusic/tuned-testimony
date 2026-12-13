@@ -3,6 +3,36 @@ import type { Song } from "../types";
 
 export const hymnSingles: Song[] = [
   {
+    slug: "good-christian-men-rejoice-caribbean-gospel-pop",
+    featured: true,
+    hymnId: "good-christian-men-rejoice",
+    title: "Good Christian Men, Rejoice",
+    collection: "Hymns",
+    releaseType: "Single",
+    releaseDate: "2026-12-12",
+    style: "Caribbean Gospel Pop",
+    description: "A cinematic Caribbean Gospel Pop arrangement of the traditional Christmas carol Good Christian Men, Rejoice.",
+    image: "/songs/hymns/good-christian-men-rejoice-caribbean-gospel-pop.webp",
+    links: [
+      { name: "YouTube Lyric Video", url: "https://youtu.be/8T4_5mUYPjQ" },
+    ],
+  },
+	{
+    slug: "we-three-kings-middle-eastern-folk-rock",
+    featured: true,
+    hymnId: "we-three-kings",
+    title: "We Three Kings",
+    collection: "Hymns",
+    releaseType: "Single",
+    releaseDate: "2026-12-11",
+    style: "Cinematic Soul Gospel",
+    description: "A cinematic Soul Gospel arrangement of the traditional Christmas carol We Three Kings.",
+    image: "/songs/hymns/we-three-kings-middle-eastern-folk-rock.webp",
+    links: [
+      { name: "YouTube Lyric Video", url: "https://youtu.be/PkEWRFgUi7A" },
+    ],
+  },
+	{
     slug: "o-holy-night-cinematic-soul-gospel",
     featured: true,
     hymnId: "o-holy-night",
@@ -15,6 +45,27 @@ export const hymnSingles: Song[] = [
     image: "/songs/hymns/o-holy-night-cinematic-soul-gospel.webp",
     links: [
       { name: "YouTube Lyric Video", url: "https://youtu.be/26EbnYsO4nw" },
+			{ name: "Spotify", url: "https://open.spotify.com/track/256UYYdMGUe3nywY983suM?si=ca61c43af2114e9f" },
+			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=K_ATSlCWoDw&si=C7canR51p8LUBU2Z&drli=1" },
+			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVFRPW1H?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_qvkywhkHEGsRjL36queHBx55A" },
+    ],
+  },
+  {
+    slug: "o-come-o-come-emmanuel-cinematic-country-gospel",
+    featured: true,
+    hymnId: "o-come-o-come-emmanuel",
+    title: "O Come, O Come Emmanuel	",
+    collection: "Hymns",
+    releaseType: "Single",
+    releaseDate: "2026-12-04",
+    style: "Cinematic Country Gospel",
+    description: "A cinematic Country Gospel arrangement of the traditional Christmas carol O Come, O Come Emmanuel.",
+    image: "/songs/hymns/o-come-o-come-emmanuel-cinematic-country-gospel.webp",
+    links: [
+      { name: "YouTube Lyric Video", url: "https://youtu.be/ReCfkRMZ2RA" },
+			{ name: "Spotify", url: "https://open.spotify.com/track/1QBRbzGZkjafeJSipGAKsA?si=8eb7edb3f0f9429d" },
+			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=88TA767DbIk&si=BR2q5b9gFj3Xbnti&drli=1" },
+			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVGZ45RL?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_70MTg9FjLEDJnFdMWF5vtv2lU" },
     ],
   }, 
 	{
@@ -30,6 +81,9 @@ export const hymnSingles: Song[] = [
     image: "/songs/hymns/god-rest-ye-merry-gentlemen-caribbean-roots-gospel-reggae.webp",
     links: [
       { name: "YouTube Lyric Video", url: "https://youtu.be/oR-1ugrjFcE" },
+			{ name: "Spotify", url: "https://open.spotify.com/track/4Tb7zPWT6jmYQF4ex5OWM6?si=2f348e4fe6ca47ee" },
+			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=H_76tMkr0Cg&si=mldx6yD7hLSGtP3k&drli=1" },
+			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVSJDYDB?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_7ltFPql04ghW7htpZhDHG3p67" },
     ],
   },
   {

@@ -18,6 +18,7 @@ export const internationalSingles: Song[] = [
       { name: "Apple Music", url: "https://music.apple.com/us/song/il-est-n%C3%A9-le-divin-enfant/6842951828", },
       { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HTVKZPTW?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_ymtEXgmlKSEhKCnI8uL7uI4QD", },
       { name: "Deezer", url: "https://link.deezer.com/s/35926fyxDv9QHLny15Gn3", },
+      { name: "Amuse SmartLink", url: "https://share.amuse.io/track/tuned-testimony-il-est-ne-le-divin-enfant", },
     ],
   },
   {

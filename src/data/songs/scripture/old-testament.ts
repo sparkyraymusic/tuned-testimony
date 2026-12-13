@@ -533,6 +533,10 @@ export const oldTestamentSingles: Song[] = [
     links: [
       { name: "YouTube Lyric Video", url: "https://youtu.be/ilO7YmuFUU0", },
       { name: "Scripture", url: "https://www.churchofjesuschrist.org/study/scriptures/ot/mal/3?lang=eng" },
+      { name: "Spotify", url: "https://open.spotify.com/track/3GdlkkvcksbcX3Qady9VSc?si=9df03c0202df4676", },
+      { name: "YouTube Music", url: "https://music.youtube.com/watch?v=7ABaBtNnG-4&si=2hTkf4A3Pc_-2Xz1&drli=1", },
+      { name: "Apple Music", url: "https://music.apple.com/us/song/windows-of-heaven/6843716595", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HV2MKGX9?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_Cj10oY2HR8aUkNkJ12TFfkJq8", },
     ],
   },
   {

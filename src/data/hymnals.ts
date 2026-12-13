@@ -647,13 +647,27 @@ export const hymnCatalog = {
       "home-and-church": "1208"
     }
   },
+  "o-come-o-come-emmanuel": {
+    "title": "O Come, O Come Emmanuel",
+    "numbers": {
+      "home-and-church": "1211"
+    }
+  },
   // Hymns outside the indexed hymnals
   "god-rest-ye-merry-gentlemen": {
     title: "God Rest Ye Merry, Gentlemen",
     numbers: {},
   },
+  "good-christian-men-rejoice": {
+    title: "Good Christian Men, Rejoice",
+    numbers: {},
+  },
   "o-holy-night": {
     title: "O Holy Night",
+    numbers: {},
+  },
+  "we-three-kings": {
+    title: "We Three Kings",
     numbers: {},
   },
 } satisfies Record<string, HymnDefinition>;
