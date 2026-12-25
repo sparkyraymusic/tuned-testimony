@@ -654,6 +654,10 @@ export const hymnCatalog = {
     }
   },
   // Hymns outside the indexed hymnals
+  "ding-dong-merrily-on-high": {
+    title: "Ding Dong! Merrily on High",
+    numbers: {},
+  },
   "god-rest-ye-merry-gentlemen": {
     title: "God Rest Ye Merry, Gentlemen",
     numbers: {},

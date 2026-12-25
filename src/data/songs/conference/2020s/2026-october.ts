@@ -117,6 +117,9 @@ export const october2026ConferenceSongs: Song[] = [
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/18douglas?lang=eng", },
       { name: "YouTube Lyric Video", url: "https://youtu.be/THpSjC2sDeY", },
+      { name: "Spotify", url: "https://open.spotify.com/track/0AvOahFcrmHzQKCheFp4uE?si=1ee4c6f0e8f7483d", },
+      { name: "YouTube Music", url: "https://open.spotify.com/track/0AvOahFcrmHzQKCheFp4uE?si=5b0c2e667e734e6e", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWWKX4HS?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_NzDOWjgaZurLo0RruRb3Pqbds", },
     ],
   },
   {
@@ -263,6 +266,10 @@ export const october2026ConferenceSongs: Song[] = [
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/41eyring?lang=eng", },
       { name: "YouTube Lyric Video", url: "https://youtu.be/gXB0thjjoRI", },
+      { name: "Spotify", url: "https://open.spotify.com/track/1vTWavSqKd0YnTHfkBYb3T?si=3719fc2d87654ea8", },
+      { name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_maQs4JN2Uo3qXRjUJTAL-UxJ9-EXONxfo&si=24uOIafdqXvWHvb7&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVRZKP4L?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_6y8GvpqZALpsa6Nc2wwEPs8Ht", },
+      { name: "Apple Music", url: "https://music.apple.com/us/song/fear-not-i-am-with-thee/6849487762", },
     ],
   },
   {
@@ -283,6 +290,9 @@ export const october2026ConferenceSongs: Song[] = [
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/42chibota?lang=eng", },
       { name: "YouTube Lyric Video", url: "https://youtu.be/hkWJX4hbWo8", },
+      { name: "Spotify", url: "https://open.spotify.com/track/0E6aZ8l8XX5iEHhSP8uXg5?si=4323a6b844cd42e0", },
+      { name: "YouTube Music", url: "https://music.youtube.com/watch?v=YUTOfSI38SU&si=8S3K_oEh_MFliYD2&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HW4XF9R2?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_LRC7mMvu74BdkWQRZtz86MS0D", },
     ],
   },
   {
@@ -330,6 +340,7 @@ export const october2026ConferenceSongs: Song[] = [
       { name: "Spotify", url: "https://open.spotify.com/track/3HcZOFDLW9xuJDu0G7SynS?si=78dad4cf89f74790", },
       { name: "YouTube Music", url: "https://music.youtube.com/watch?v=WA3eSe-VexE&si=9NWm02L3ffmMHTd1&drli=1", },
       { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVGSN1X3?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_CJvblzNYwjEbSHHHDf59IWtYk", },
+      { name: "Apple Music", url: "https://music.apple.com/us/album/come-unto-christ-single/6847530989", },
     ],
   },
   {
@@ -399,6 +410,11 @@ export const october2026ConferenceSongs: Song[] = [
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/51uchtdorf?lang=eng", },
       { name: "YouTube Lyric Video", url: "https://youtu.be/cdYwKPwugqY", },
+      { name: "Spotify", url: "https://open.spotify.com/track/3Ll1dZpMX2k1087e97v65y?si=df262ac9587c413a", },
+      { name: "YouTube Music", url: "https://music.youtube.com/watch?v=Hom_D5Pzgsg&si=i8P7uvJ0LsRFFqLG&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HW4XF9R2?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_LRC7mMvu74BdkWQRZtz86MS0D", },
+      { name: "Apple Music", url: "https://music.apple.com/us/song/christ-centered-unity/6849682785", },
+
     ],
   },
   {
@@ -496,7 +512,10 @@ export const october2026ConferenceSongs: Song[] = [
     description: "Inspired by Elder Gary E. Stevenson's October 2026 General Conference address, “Fruit to Make One Happy” is a joyful acoustic folk-pop song that draws on Lehi's vision of the tree of life. It celebrates our identity as children of God, the plan of happiness, and the gift of the Holy Ghost, reminding us that the joy of living the gospel of Jesus Christ grows sweeter when we share it.",
     links: [
       { name: "Talk", url: "https://www.churchofjesuschrist.org/study/general-conference/2026/10/57stevenson?lang=eng", },
-      { name: "YouTube Lyric Video", url: "https://youtu.be/hPavftfGAEE", }
+      { name: "YouTube Lyric Video", url: "https://youtu.be/hPavftfGAEE", },
+      { name: "Spotify", url: "https://open.spotify.com/track/2glkqXxMPn3HZMMQVhp5Oy?si=775a2292717d44fd", },
+      { name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_lDp8fi3dtbY0TW6RKu0ba1EZP8l3AcA6g&si=4xiC4A73dCEFz8fz&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWWQN9WZ?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_uV6qV70fTksFkuwlKg38pLvEp", },
     ],
   },
 ];

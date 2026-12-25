@@ -497,8 +497,12 @@ export const oldTestamentSingles: Song[] = [
     image: "/songs/scripture/old-testament/daniel-2-44-45-a-kingdom-that-shall-never-fall.webp",
     description: "A scripture song based on Daniel 2:44-45. 'And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed...'",
     links: [
-      { name: "YouTube Lyric Video", url: "https://youtu.be/TDGIL8HQClE", },
       { name: "Scripture", url: "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/2?lang=eng" },
+      { name: "YouTube Lyric Video", url: "https://youtu.be/TDGIL8HQClE", },
+      { name: "Spotify", url: "https://open.spotify.com/track/59LJr9SMJKlDIhsuCxd6or?si=35e783c8990743eb", },
+      { name: "YouTube Music", url: "https://music.youtube.com/watch?v=wFQcwFzyfO0&si=qqIf6qEmI7JfzGBa&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HW4RQ41N?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_akEx81wFyarGPgVFd7SHgrfSq", },
+      { name: "Apple Music", url: "https://music.apple.com/us/song/a-kingdom-that-shall-never-fall/6849682930", },
     ],
   },
   {
@@ -514,13 +518,16 @@ export const oldTestamentSingles: Song[] = [
     image: "/songs/scripture/old-testament/amos-3-7-through-his-prophets.webp",
     description: "A scripture song based on Amos 3:7. 'Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets...'",
     links: [
-      { name: "YouTube Lyric Video", url: "https://youtu.be/9V8Z647X0os", },
       { name: "Scripture", url: "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/3?lang=eng" },
+      { name: "YouTube Lyric Video", url: "https://youtu.be/9V8Z647X0os", },
+      { name: "Spotify", url: "https://open.spotify.com/track/5b1G632y6yEjGoaWdrswqI?si=e811d44d2cb045b3", },
+      { name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_k631xqRD05b3SXNiTiAKYCDGkbRvyaGfU&si=_85a2ou8o_umWesZ&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWWPVSMQ?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_pe2OBRbGdWh2ScN138JB9d0ss", },
     ],
   },
   {
     slug: "malachi-3-8-10-window-of-heaven",
-    title: "Window of Heaven",
+    title: "Windows of Heaven",
     collection: "Scripture",
     releaseType: "Single",
     style: "Scripture Song",
@@ -537,6 +544,8 @@ export const oldTestamentSingles: Song[] = [
       { name: "YouTube Music", url: "https://music.youtube.com/watch?v=7ABaBtNnG-4&si=2hTkf4A3Pc_-2Xz1&drli=1", },
       { name: "Apple Music", url: "https://music.apple.com/us/song/windows-of-heaven/6843716595", },
       { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HV2MKGX9?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_Cj10oY2HR8aUkNkJ12TFfkJq8", },
+      { name: "Amuse SmartLink", url: "https://share.amuse.io/track/tuned-testimony-windows-of-heaven", },
+      { name: "Deezer", url: "https://link.deezer.com/s/35iqg5xPvBJVevjRUyZko", },
     ],
   },
   {
@@ -552,8 +561,11 @@ export const oldTestamentSingles: Song[] = [
     image: "/songs/scripture/old-testament/malachi-4-5-6-turn-our-hearts.webp",
     description: "A scripture song based on Malachi 4:5-6. 'Behold, I will send you Elijah the prophet...'",
     links: [
-      { name: "YouTube Lyric Video", url: "https://youtu.be/m1INYVbMCz0", },
       { name: "Scripture", url: "https://www.churchofjesuschrist.org/study/scriptures/ot/mal/4?lang=eng" },
+      { name: "YouTube Lyric Video", url: "https://youtu.be/m1INYVbMCz0", },
+      { name: "Spotify", url: "https://open.spotify.com/track/321yLjjGAGG3H7LuD7nUZF?si=7911592416844e20", },
+      { name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_n4ywJNdf8gVjElqo4yy4k1zFfD7jK1ayM&si=1Hhg9D1unknyyTiZ&drli=1", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWWYZMYL?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_MObDyQbbjW9Bzm4oI7Xuw2afV", },
     ],
   },
 ];

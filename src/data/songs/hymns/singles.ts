@@ -3,6 +3,24 @@ import type { Song } from "../types";
 
 export const hymnSingles: Song[] = [
   {
+    slug: "ding-dong-merrily-on-high-afrobeat-gospel-pop",
+    featured: true,
+    hymnId: "ding-dong-merrily-on-high",
+    title: "Ding Dong! Merrily on High",
+    collection: "Hymns",
+    releaseType: "Single",
+    releaseDate: "2026-12-16",
+    style: "Afrobeat Gospel Pop",
+    description: "A cinematic Afrobeat Gospel Pop arrangement of the traditional Christmas carol Ding Dong! Merrily on High.",
+    image: "/songs/hymns/ding-dong-merrily-on-high-afrobeat-gospel-pop.webp",
+    links: [
+      { name: "YouTube Lyric Video", url: "https://youtu.be/SX2xj6K8HPg" },
+			{ name: "Spotify", url: "https://open.spotify.com/track/7Jp5Go9moBszT0vP3bHhXG?si=c6019007313a45fb" },
+			{ name: "YouTube Music", url: "https://music.youtube.com/playlist?list=OLAK5uy_mZoVbloa2X1c-79RHItIjMQ2NRWzC4V_Q&si=i6-S06dmBT3cwt-J&drli=1" },
+			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWP2GWBF?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_xSSXN2TSYCirsr1po1wfuUSv4" },
+    ],
+  },
+	{
     slug: "good-christian-men-rejoice-caribbean-gospel-pop",
     featured: true,
     hymnId: "good-christian-men-rejoice",
@@ -15,6 +33,9 @@ export const hymnSingles: Song[] = [
     image: "/songs/hymns/good-christian-men-rejoice-caribbean-gospel-pop.webp",
     links: [
       { name: "YouTube Lyric Video", url: "https://youtu.be/8T4_5mUYPjQ" },
+			{ name: "Spotify", url: "https://open.spotify.com/track/2pmQ3clTQ6sKaKPpkesnef?si=f0bdfe6003f24e2c" },
+			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=M7z7ArwjyW4&si=Sp6fqtem97r_xbT4&drli=1" },
+			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWG2YTJP?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_jbrwNQv8mUhbLvYUgJDuS2lXL" },
     ],
   },
 	{
@@ -30,6 +51,9 @@ export const hymnSingles: Song[] = [
     image: "/songs/hymns/we-three-kings-middle-eastern-folk-rock.webp",
     links: [
       { name: "YouTube Lyric Video", url: "https://youtu.be/PkEWRFgUi7A" },
+			{ name: "Spotify", url: "https://open.spotify.com/track/5v42osnf0mkcqQjXFGi7nC?si=d840013fe0dc4270" },
+			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=PzidSGYiNuE&si=CiPjv9fwfpuXi3__&drli=1" },
+			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HWFTTVRT?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_QzQt76Fj6bkzpBCvUtAr3Mk2T" },
     ],
   },
 	{
@@ -48,6 +72,7 @@ export const hymnSingles: Song[] = [
 			{ name: "Spotify", url: "https://open.spotify.com/track/256UYYdMGUe3nywY983suM?si=ca61c43af2114e9f" },
 			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=K_ATSlCWoDw&si=C7canR51p8LUBU2Z&drli=1" },
 			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVFRPW1H?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_qvkywhkHEGsRjL36queHBx55A" },
+			{ name: "Apple Music", url: "https://music.apple.com/us/song/o-holy-night/6846921240" },
     ],
   },
   {
@@ -66,8 +91,9 @@ export const hymnSingles: Song[] = [
 			{ name: "Spotify", url: "https://open.spotify.com/track/1QBRbzGZkjafeJSipGAKsA?si=8eb7edb3f0f9429d" },
 			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=88TA767DbIk&si=BR2q5b9gFj3Xbnti&drli=1" },
 			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVGZ45RL?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_70MTg9FjLEDJnFdMWF5vtv2lU" },
+			{ name: "Apple Music", url: "https://music.apple.com/us/album/o-come-o-come-emmanuel-single/6847530887" }
     ],
-  }, 
+  },
 	{
     slug: "god-rest-ye-merry-gentlemen-caribbean-roots-gospel-reggae",
     featured: true,
@@ -84,6 +110,7 @@ export const hymnSingles: Song[] = [
 			{ name: "Spotify", url: "https://open.spotify.com/track/4Tb7zPWT6jmYQF4ex5OWM6?si=2f348e4fe6ca47ee" },
 			{ name: "YouTube Music", url: "https://music.youtube.com/watch?v=H_76tMkr0Cg&si=mldx6yD7hLSGtP3k&drli=1" },
 			{ name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HVSJDYDB?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_7ltFPql04ghW7htpZhDHG3p67" },
+			{ name: "Apple Music", url: "https://music.apple.com/us/album/god-rest-ye-merry-gentlemen-single/6849487198" }
     ],
   },
   {

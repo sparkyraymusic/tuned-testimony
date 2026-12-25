@@ -82,7 +82,7 @@ export const originalSingles: Song[] = [
       { name: "Spotify", url: "https://open.spotify.com/track/5R710KuRCJjBaFPT3IAW8b?si=fbd1bd80b195475f", },
       { name: "YouTube Music", url: "https://music.youtube.com/watch?v=ehHukPhqp2A&si=9gF8BP4NWba3kuJT", },
       { name: "Apple Music", url: "https://music.apple.com/us/album/i-saw-a-pillar-of-light-single/6802166793", },
-      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HFHLTHVY?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_gEg7wEQYRfA2yo45uSdgINFUJ", },
+      { name: "Amazon Music", url: "https://music.amazon.com/tracks/B0HFHLTHVY?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_7RO1916chC5M65s9qw1Gf9TIq", },
     ],
   },
 ];
