@@ -1,3 +1,6 @@
+import { connection } from "next/server";
+import Image from "next/image";
+import { scriptureAlbums, formatAlbumDate } from "@/data/songs/scripture/albums";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader";
@@ -25,6 +28,7 @@ const volumeNames: Record<string, string> = {
 export default async function ScriptureCollectionPage({
   params,
 }: PageProps) {
+  await connection();
   const { slug } = await params;
 
   const collection = scriptureCollections.find(
@@ -43,6 +47,9 @@ export default async function ScriptureCollectionPage({
       song.scriptureVolume === scriptureVolume,
   );
 
+  const albums = scriptureAlbums.filter(album => album.volume === scriptureVolume);
+  const queue = buildListeningQueue(collectionSongs);
+
   const books = Array.from(
     new Set(
       collectionSongs
@@ -58,7 +65,7 @@ export default async function ScriptureCollectionPage({
         <div className={styles.heroContent}>
           <p className="eyebrow">Scripture Collection</p>
           <h1>{collection.title}</h1>
-          <PlayAll title={collection.title} queue={buildListeningQueue(collectionSongs)} />
+          {queue.tracks.length > 0 && <PlayAll title={collection.title} queue={queue} />}
           <p>{collection.subtitle}</p>
 
           <Link className="button button-secondary" href="/scripture">
@@ -67,11 +74,24 @@ export default async function ScriptureCollectionPage({
         </div>
       </section>
       <section className={styles.catalog}>
+        {albums.map(album => (
+          <Link key={album.slug} className={styles.album} href={`/scripture/albums/${album.slug}`}>
+            <Image src={album.image} alt="" width={240} height={240} />
+            <div>
+              <p className="eyebrow">Album {album.seriesNumber} of {album.seriesSize}</p>
+              <h2>{album.title}</h2>
+              <p>{formatAlbumDate(album.releaseDate)} &middot; {album.tracks.length} tracks</p>
+              <strong>View album &rarr;</strong>
+            </div>
+          </Link>
+        ))}
+        {albums.length > 0 && <h2>Browse by book</h2>}
         {books.length > 0 ? (
           books.map((book) => {
             const bookSongs = collectionSongs.filter(
               (song) => song.scriptureBook === book,
             );
+            const bookQueue = buildListeningQueue(bookSongs);
             return (
               <details key={book} className={styles.bookSection} name="scripture-book">
                 <summary className={styles.bookHeading}>
@@ -81,7 +101,7 @@ export default async function ScriptureCollectionPage({
                   </span>
                   <span className={styles.chevron} aria-hidden="true" />
                 </summary>
-                <PlayAll title={`${collection.title} · ${book}`} queue={buildListeningQueue(bookSongs)} />
+                {bookQueue.tracks.length > 0 && <PlayAll title={`${collection.title} · ${book}`} queue={bookQueue} />}
 
                 <div className={styles.songList}>
                   {bookSongs.map((song) => (

@@ -2,8 +2,12 @@ import type { StreamingLink } from "./types";
 
 export type SongVideo = { id: string; isShort: boolean; isCinematic: boolean; isMusic: boolean };
 
+export function availableLinks(links: StreamingLink[], now = Date.now()) {
+  return links.filter(link => !link.availableAt || Date.parse(link.availableAt) <= now);
+}
+
 export function getSongVideo(links: StreamingLink[]): SongVideo | undefined {
-  const videos = links.flatMap((link) => {
+  const videos = availableLinks(links).flatMap((link) => {
     const name = link.name.trim();
     const isCinematic = /^(YouTube )?Cinematic( Lyric Video)?$/i.test(name);
     if (!isCinematic && !/^(YouTube )?Lyric (Video|Shorts?)$|^YouTube (Vertical Lyric Video|Shorts?|Music)$/i.test(name)) return [];

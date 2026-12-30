@@ -4,7 +4,6 @@ import type { Song } from "../types";
 export const hymnSingles: Song[] = [
   {
     slug: "ding-dong-merrily-on-high-afrobeat-gospel-pop",
-    featured: true,
     hymnId: "ding-dong-merrily-on-high",
     title: "Ding Dong! Merrily on High",
     collection: "Hymns",
@@ -22,7 +21,6 @@ export const hymnSingles: Song[] = [
   },
 	{
     slug: "good-christian-men-rejoice-caribbean-gospel-pop",
-    featured: true,
     hymnId: "good-christian-men-rejoice",
     title: "Good Christian Men, Rejoice",
     collection: "Hymns",
@@ -40,7 +38,6 @@ export const hymnSingles: Song[] = [
   },
 	{
     slug: "we-three-kings-middle-eastern-folk-rock",
-    featured: true,
     hymnId: "we-three-kings",
     title: "We Three Kings",
     collection: "Hymns",
@@ -58,7 +55,6 @@ export const hymnSingles: Song[] = [
   },
 	{
     slug: "o-holy-night-cinematic-soul-gospel",
-    featured: true,
     hymnId: "o-holy-night",
     title: "O Holy Night",
     collection: "Hymns",
@@ -77,7 +73,6 @@ export const hymnSingles: Song[] = [
   },
   {
     slug: "o-come-o-come-emmanuel-cinematic-country-gospel",
-    featured: true,
     hymnId: "o-come-o-come-emmanuel",
     title: "O Come, O Come Emmanuel	",
     collection: "Hymns",
@@ -96,7 +91,6 @@ export const hymnSingles: Song[] = [
   },
 	{
     slug: "god-rest-ye-merry-gentlemen-caribbean-roots-gospel-reggae",
-    featured: true,
     hymnId: "god-rest-ye-merry-gentlemen",
     title: "God Rest Ye Merry, Gentlemen",
     collection: "Hymns",

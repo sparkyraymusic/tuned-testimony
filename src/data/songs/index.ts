@@ -1,3 +1,4 @@
+import { scriptureAlbums } from "./scripture/albums";
 import { byuEducationWeekSongs } from "./speeches-songified/byu-education-week";
 import { byuSpeechesSongs } from "./speeches-songified/byu-speeches";
 import { aRoyalArmySongs } from "./hymns/a-royal-army";
@@ -70,6 +71,7 @@ export const songs = [
   ...kidsSingles,
   ...originalSingles,
   ...scriptureSingles,
+  ...scriptureAlbums.flatMap(album => album.tracks),
   ...october2026ConferenceSongs,
   ...april2026ConferenceSongs,
   ...october2025ConferenceSongs,

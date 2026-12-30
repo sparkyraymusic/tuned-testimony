@@ -3,9 +3,14 @@ import { test, expect } from "@playwright/test";
 test("hymns feature selected singles and browse singles alongside album tracks", async ({ page }) => {
   await page.goto("/hymns");
   const featured = page.getByRole("region", { name: "Featured Releases" });
-  await expect(featured.getByRole("heading", { level: 3 })).toHaveText([
-    "A Poor Wayfaring Man of Grief", "Battle Hymn of the Republic", "Joseph Smith's First Prayer",
-  ]);
+  const cards = featured.getByRole("link");
+  const total = await cards.count();
+  expect(total).toBeGreaterThan(3);
+  await expect(featured.getByText(`1–3 of ${total}`)).toBeVisible();
+  await featured.getByRole("button", { name: "Previous release" }).click();
+  await expect(featured.getByText(`${total - 2}–${total} of ${total}`)).toBeVisible();
+  await featured.getByRole("button", { name: "Next release" }).click();
+  await expect(featured.getByText(`1–3 of ${total}`)).toBeVisible();
   const catalog = page.getByRole("region", { name: "All Hymn Songs" });
   await page.getByLabel("Search by title").fill("Joseph Smith's First Prayer");
   await expect(catalog.getByRole("heading", { level: 3 })).toHaveCount(2);
@@ -30,6 +35,10 @@ test("hymns feature selected singles and browse singles alongside album tracks",
 test("hymn browsing controls fit a mobile screen", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/hymns");
+  const featured = page.getByRole("region", { name: "Featured Releases" });
+  await expect(featured.getByText(/^1 of \d+$/)).toBeVisible();
+  await featured.getByRole("button", { name: "Next release" }).press("Enter");
+  await expect(featured.getByText(/^2 of \d+$/)).toBeVisible();
   await page.getByLabel("Search by title").fill("Battle Hymn");
   await page.getByLabel("Musical style").selectOption("Cinematic Gospel Rock");
   await expect(page.getByRole("region", { name: "All Hymn Songs" }).getByRole("heading", { level: 3 })).toHaveCount(1);

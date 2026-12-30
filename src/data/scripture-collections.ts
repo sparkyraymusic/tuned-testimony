@@ -15,7 +15,7 @@ export const scriptureCollections: ScriptureCollection[] = [
   {
     slug: "new-testament",
     title: "New Testament",
-    subtitle: "Songs inspired by scripture from the New Testament.",
+    subtitle: "Explore Scripture Mastery albums and browse songs by book.",
     image: "/songs/scripture/new-testament/default.webp",
   },
   {

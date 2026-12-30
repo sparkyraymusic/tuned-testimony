@@ -3,6 +3,8 @@ import type { HymnId } from "../hymnals";
 export type StreamingLink = {
   name: string;
   url: string;
+  availableAt?: string;
+  sunoModel?: string;
 };
 
 export type SongCollection =

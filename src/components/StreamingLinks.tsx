@@ -8,7 +8,7 @@ import {
   FaSpotify,
   FaYoutube,
 } from "react-icons/fa6";
-import { SiDeezer, SiTidal, SiYoutubemusic } from "react-icons/si";
+import { SiDeezer, SiSuno, SiTidal, SiYoutubemusic } from "react-icons/si";
 
 import styles from "./StreamingLinks.module.css";
 
@@ -30,6 +30,7 @@ const icons = {
   "YouTube Vertical Lyric Video": FaYoutube,
   "YouTube Short": FaYoutube,
   Spotify: FaSpotify,
+  Suno: SiSuno,
   "Apple Music": FaApple,
   "YouTube Music": SiYoutubemusic,
   "Amazon Music": FaAmazon,

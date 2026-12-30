@@ -1,3 +1,4 @@
+import { connection } from "next/server";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
@@ -8,7 +9,8 @@ import styles from "./page.module.css";
 import PlayAll from "@/components/PlayAll";
 import { buildListeningQueue } from "@/lib/listening";
 
-export default function ScripturePage() {
+export default async function ScripturePage() {
+  await connection();
   return (
     <main className={styles.page}>
       <SiteHeader />

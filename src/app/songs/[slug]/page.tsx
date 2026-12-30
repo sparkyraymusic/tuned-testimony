@@ -1,5 +1,7 @@
+import { connection } from "next/server";
+import { formatAlbumDate } from "@/data/songs/scripture/albums";
 import SongVideo from "@/components/SongVideo";
-import { getSongVideo } from "@/data/songs/get-song-video";
+import { availableLinks, getSongVideo } from "@/data/songs/get-song-video";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -18,6 +20,7 @@ type SongPageProps = {
 };
 
 export default async function SongPage({ params }: SongPageProps) {
+  await connection();
   const { slug } = await params;
 
   const song = songs.find((item) => item.slug === slug);
@@ -30,8 +33,16 @@ export default async function SongPage({ params }: SongPageProps) {
     (item) => item.slug === song.albumSlug
   );
 
+  const albumHref = song.collection === "Scripture"
+    ? `/scripture/albums/${song.albumSlug}`
+    : `/hymns/${song.albumSlug}`;
   const image = getSongImage(song, album?.image);
-  const video = getSongVideo(song.links);
+  const links = availableLinks(song.links);
+  const scripture = song.collection === "Scripture" && song.albumSlug
+    ? links.find(link => link.name === "Scripture")
+    : undefined;
+  const listeningLinks = links.filter(link => link !== scripture);
+  const video = getSongVideo(links);
   const isSpeech = song.collection === "Speeches Songified";
   const displayTitle = isSpeech
     ? song.title.replace(/\s*\(Speeches Songified\)\s*$/i, "")
@@ -72,7 +83,13 @@ export default async function SongPage({ params }: SongPageProps) {
 
             <p className={styles.style}>{isSpeech ? "Speeches Songified" : song.style}</p>
 
-            <p className={styles.description}>{song.description}</p>
+            <p className={styles.description}>
+              {scripture ? (
+                <a href={scripture.url} target="_blank" rel="noopener noreferrer" className="underline">
+                  {song.scriptureReference}
+                </a>
+              ) : song.description}
+            </p>
             {song.collection === "Speeches Songified" && (
               <dl className={styles.speechMeta}>
                 <div><dt>Speaker</dt><dd>{song.speechSpeaker}</dd></div>
@@ -86,22 +103,23 @@ export default async function SongPage({ params }: SongPageProps) {
           {song.albumSlug && song.albumTitle && (
             <div className={styles.meta}>
               <span>From the album</span>
-              <Link href={`/hymns/${song.albumSlug}`}>
+              <Link href={albumHref}>
                 {song.albumTitle}
               </Link>
             </div>
           )}
-            <StreamingLinks
-              links={song.links}
-              label="Listen & Watch"
-            />
+            {listeningLinks.length ? (
+              <StreamingLinks links={listeningLinks} label="Listen & Watch" />
+            ) : song.releaseDate && (
+              <p>Release date <time dateTime={song.releaseDate}>{formatAlbumDate(song.releaseDate)}</time> ? Listening links coming soon</p>
+            )}
 						<div className={styles.actions}>
             {song.albumSlug && song.albumTitle && (
               <Link
                 className="button button-secondary"
-                href={`/hymns/${song.albumSlug}`}
+                href={albumHref}
               >
-                Back to {song.albumTitle}
+                {song.collection === "Scripture" ? "View track list" : `Back to ${song.albumTitle}`}
               </Link>
             )}
               {song.collection === "Speeches Songified" && <Link className="button button-secondary" href="/speeches-songified">Back to Speeches Songified</Link>}

@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa6";
 import Image from "next/image";
 import Link from "next/link";
 import type { Song } from "@/data/songs/types";
@@ -18,7 +19,7 @@ function newest(a: Song, b: Song) {
 }
 
 function SongCards({ songs }: { songs: Song[] }) {
-  return <div className={styles.singlesGrid}>
+  return <>
     {songs.map(song => <Link key={song.slug} href={`/songs/${song.slug}`} className={styles.singleCard}>
       {song.image && <div className={styles.singleArt}>
         <Image src={song.image} alt={`${song.title} cover art`} fill sizes="(max-width: 600px) 90vw, (max-width: 1000px) 45vw, 430px" className={styles.singleImage} />
@@ -29,6 +30,51 @@ function SongCards({ songs }: { songs: Song[] }) {
         <p>{song.releaseType === "Album Track" ? song.albumTitle ?? "Album track" : "Single"}</p>
       </div>
     </Link>)}
+  </>;
+}
+
+function FeaturedCarousel({ songs }: { songs: Song[] }) {
+  const rail = useRef<HTMLDivElement>(null);
+  const [first, setFirst] = useState(0);
+  const [visible, setVisible] = useState(3);
+
+  useEffect(() => {
+    const row = rail.current!;
+    const update = () => {
+      const step = (row.children[1] as HTMLElement | undefined)?.offsetLeft;
+      if (step) {
+        setVisible(Math.round(row.clientWidth / step));
+        setFirst(Math.round(row.scrollLeft / step));
+      }
+    };
+    const observer = new ResizeObserver(update);
+    observer.observe(row);
+    row.addEventListener("scroll", update);
+    return () => {
+      observer.disconnect();
+      row.removeEventListener("scroll", update);
+    };
+  }, []);
+
+  function move(direction: number) {
+    const row = rail.current!;
+    const positions = songs.length - visible + 1;
+    const target = (first + direction + positions) % positions;
+    const card = row.children[target] as HTMLElement;
+    row.scrollTo({ left: card.offsetLeft });
+  }
+
+  return <div>
+    {songs.length > visible && <div className={styles.carouselControls}>
+      <button aria-label="Previous release" onClick={() => move(-1)}><FaChevronLeft /></button>
+      <span aria-live="polite" aria-atomic="true">
+        {first + 1}{visible > 1 && `–${first + visible}`} of {songs.length}
+      </span>
+      <button aria-label="Next release" onClick={() => move(1)}><FaChevronRight /></button>
+    </div>}
+    <div className={styles.rail} ref={rail}>
+      <SongCards songs={songs} />
+    </div>
   </div>;
 }
 
@@ -52,7 +98,7 @@ export default function HymnSongBrowser({ songs }: { songs: Song[] }) {
         <p>Discover these featured hymn arrangements.</p>
         <PlayAll title="Featured Hymn Releases" queue={buildListeningQueue(featured)} />
       </div>
-      <SongCards songs={featured} />
+      <FeaturedCarousel songs={featured} />
     </section>}
     <section className={styles.singlesSection} aria-labelledby="all-hymn-songs">
       <div className={styles.sectionHeading}>
@@ -72,7 +118,7 @@ export default function HymnSongBrowser({ songs }: { songs: Song[] }) {
       </div>
       <p role="status">{filtered.length} {filtered.length === 1 ? "song" : "songs"}{filtered.length > limit ? ` · Showing ${limit}` : ""}</p>
       <PlayAll title="Hymn Songs" queue={buildListeningQueue(filtered)} />
-      {filtered.length ? <SongCards songs={filtered.slice(0, limit)} /> : <p>No songs match your search. Try another title or choose All styles.</p>}
+      {filtered.length ? <div className={styles.singlesGrid}><SongCards songs={filtered.slice(0, limit)} /></div> : <p>No songs match your search. Try another title or choose All styles.</p>}
       {filtered.length > limit && <button className={`button button-secondary ${styles.showMore}`} onClick={() => setLimit(limit + 24)}>Show more songs</button>}
     </section>
   </>;
