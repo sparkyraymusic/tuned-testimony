@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { FaChevronLeft, FaChevronRight } from "react-icons/fa6";
+import { useState } from "react";
+import Carousel from "./Carousel";
 import Image from "next/image";
 import Link from "next/link";
 import type { Song } from "@/data/songs/types";
@@ -33,51 +33,6 @@ function SongCards({ songs }: { songs: Song[] }) {
   </>;
 }
 
-function FeaturedCarousel({ songs }: { songs: Song[] }) {
-  const rail = useRef<HTMLDivElement>(null);
-  const [first, setFirst] = useState(0);
-  const [visible, setVisible] = useState(3);
-
-  useEffect(() => {
-    const row = rail.current!;
-    const update = () => {
-      const step = (row.children[1] as HTMLElement | undefined)?.offsetLeft;
-      if (step) {
-        setVisible(Math.round(row.clientWidth / step));
-        setFirst(Math.round(row.scrollLeft / step));
-      }
-    };
-    const observer = new ResizeObserver(update);
-    observer.observe(row);
-    row.addEventListener("scroll", update);
-    return () => {
-      observer.disconnect();
-      row.removeEventListener("scroll", update);
-    };
-  }, []);
-
-  function move(direction: number) {
-    const row = rail.current!;
-    const positions = songs.length - visible + 1;
-    const target = (first + direction + positions) % positions;
-    const card = row.children[target] as HTMLElement;
-    row.scrollTo({ left: card.offsetLeft });
-  }
-
-  return <div>
-    {songs.length > visible && <div className={styles.carouselControls}>
-      <button aria-label="Previous release" onClick={() => move(-1)}><FaChevronLeft /></button>
-      <span aria-live="polite" aria-atomic="true">
-        {first + 1}{visible > 1 && `–${first + visible}`} of {songs.length}
-      </span>
-      <button aria-label="Next release" onClick={() => move(1)}><FaChevronRight /></button>
-    </div>}
-    <div className={styles.rail} ref={rail}>
-      <SongCards songs={songs} />
-    </div>
-  </div>;
-}
-
 export default function HymnSongBrowser({ songs }: { songs: Song[] }) {
   const [query, setQuery] = useState("");
   const [style, setStyle] = useState("");
@@ -98,7 +53,7 @@ export default function HymnSongBrowser({ songs }: { songs: Song[] }) {
         <p>Discover these featured hymn arrangements.</p>
         <PlayAll title="Featured Hymn Releases" queue={buildListeningQueue(featured)} />
       </div>
-      <FeaturedCarousel songs={featured} />
+      <Carousel count={featured.length}><SongCards songs={featured} /></Carousel>
     </section>}
     <section className={styles.singlesSection} aria-labelledby="all-hymn-songs">
       <div className={styles.sectionHeading}>

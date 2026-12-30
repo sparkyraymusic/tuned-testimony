@@ -320,7 +320,7 @@ export const october2025ConferenceSongs: Song[] = [
     session: "Sunday Morning",
     sessionOrder: 4,
     talkOrder: 19,
-    image: "public/songs/conference/2025/october/jeffrey-r-holland-and-now-i-see.webp",
+    image: "/songs/conference/2025/october/jeffrey-r-holland-and-now-i-see.webp",
     talkUrl: "https://www.churchofjesuschrist.org/study/general-conference/2025/10/41holland?lang=eng",
     lyricVideo: "https://youtu.be/oLxkl9DJgSw",
     spotify: "https://open.spotify.com/track/0Ziyfc2oydKULcXxV0qpvd?si=cfa36458228f4feb",

@@ -147,57 +147,7 @@
   padding: 2.5rem 2rem 2rem;
 }
 
-.rail {
-  --columns: 3;
-  position: relative;
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: calc((100% + 1.5rem) / var(--columns) - 1.5rem);
-  gap: 1.5rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  padding-block: .5rem;
-}
-
-.rail .singleCard { scroll-snap-align: start; }
-.rail .singleCard:focus-visible { outline-offset: -2px; }
-.rail .singleArt { box-shadow: none; }
-.rail .singleCard:hover h3 { color: var(--brand); }
-.carouselControls {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: .5rem;
-  margin: -2rem 0 .5rem;
-  color: #d0e6d6;
-  font-variant-numeric: tabular-nums;
-}
-.carouselControls span { min-width: 6rem; text-align: center; }
-.carouselControls button {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1px solid #65776c;
-  background: #1b3026;
-  color: inherit;
-  cursor: pointer;
-}
-.carouselControls button:hover { background: #365941; }
-.carouselControls button:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
-@media (prefers-reduced-motion: no-preference) {
-  .rail { scroll-behavior: smooth; }
-}
-@media (max-width: 1000px) {
-  .rail { --columns: 2; }
-}
-@media (max-width: 600px) {
-  .rail { --columns: 1; }
-  .carouselControls { justify-content: center; }
-}
-
+.singleCard:hover h3 { color: var(--brand); }
 .singlesGrid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -38,6 +38,22 @@ test.beforeEach(async ({ page }) => {
   await page.route("https://www.youtube.com/iframe_api", route => route.fulfill({ contentType: "application/javascript", body: mockAPI }));
 });
 
+test("homepage playback and search share the listening session", async ({ page }) => {
+  await page.goto("/");
+  const player = page.getByRole("complementary", { name: "Listening player" });
+  await page.getByRole("button", { name: "Play Featured" }).click();
+  await expect(player).toContainText("Featured Music");
+  await page.getByRole("button", { name: "Shuffle Music" }).click();
+  await expect(player).toContainText("All Music");
+  await page.getByRole("button", { name: "Play Scripture Songs" }).click();
+  await expect(player).toContainText("Scripture Songs");
+  await page.getByRole("link", { name: "Search", exact: true }).click();
+  await page.getByRole("searchbox").fill("The Gospels");
+  await page.getByRole("searchbox").press("Enter");
+  await expect(page.getByRole("link", { name: /New Testament Scripture Mastery: The Gospels Album/ })).toBeVisible();
+  await expect(player).toContainText("Scripture Songs");
+});
+
 test("player survives navigation, advances, pauses, replaces its queue, and closes", async ({ page }) => {
   await page.goto("/hymns");
   await page.getByRole("button", { name: "Play all: All Hymns", exact: true }).click();
@@ -72,7 +88,7 @@ test("song-page playback stays in the bottom player across navigation and replac
   await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Home", exact: true }).click();
   await expect(page).toHaveURL("/");
   await expect(player).toBeVisible();
-  await page.locator('a[href="/hymns"]').click();
+  await page.locator('#music a[href="/hymns"]').click();
   await expect(page).toHaveURL("/hymns");
   await expect(player.getByRole("button", { name: "Pause", exact: true })).toBeEnabled();
   expect(await page.evaluate(() => (window as unknown as { __players: unknown[] }).__players.length)).toBe(1);
@@ -144,11 +160,11 @@ test("collection controls are present at each supported level", async ({ page })
     await expect(page.getByRole("button", { name: /^Play all:/ }).first()).toBeVisible();
   }
   await page.goto("/scripture/old-testament");
-  await page.locator("details summary").first().click();
-  await expect(page.locator("details").first().getByRole("button", { name: /^Play all:/ })).toBeVisible();
+  await page.locator("section details summary").first().click();
+  await expect(page.locator("section details").first().getByRole("button", { name: /^Play all:/ })).toBeVisible();
   await page.goto("/international");
-  await page.locator("details summary").first().click();
-  await expect(page.locator("details").first().getByRole("button", { name: /^Play all:/ })).toBeVisible();
+  await page.locator("section details summary").first().click();
+  await expect(page.locator("section details").first().getByRole("button", { name: /^Play all:/ })).toBeVisible();
 });
 
 test("mobile player fits the viewport with a visible 200px video", async ({ page }) => {
